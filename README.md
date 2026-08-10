@@ -44,12 +44,6 @@ I like my systems modular, my models capable, and my AI a little too aware.
 
 My projects span AI-powered applications, developer tools, automation, and experimental technologies.
 
-## 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=Shaehnpkd&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=Shaehnpkd&theme=dark&hide_border=false)
-
 ## 📈 Top Languages:
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shaehnpkd&theme=dark&hide_border=false&layout=compact)
