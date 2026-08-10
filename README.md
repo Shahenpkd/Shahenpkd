@@ -4,7 +4,7 @@ Founder & Chief Executive Officer at **Chromastome**, building software and digi
 
 I enjoy turning ideas into practical products that people genuinely enjoy using — combining software engineering, product development, and thoughtful design.
 
-I'm particularly interested in **AI systems, intelligent applications, automation, and privacy-conscious software**.
+I'm particularly interested in **AI systems, intelligent applications, automation, generative AI, and privacy-conscious software**.
 
 I like my systems modular, my models capable, and my AI a little too aware.
 
@@ -32,6 +32,12 @@ I like my systems modular, my models capable, and my AI a little too aware.
 ![OpenCV](https://img.shields.io/badge/OpenCV-27338E?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-222222?style=for-the-badge)
+
+### AI / Generative Tools
+
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ### Development
 
@@ -51,17 +57,18 @@ I like my systems modular, my models capable, and my AI a little too aware.
 
 ## 🚀 What I'm Building
 
-### 🏢 Chromastome
+### Chromastome
 
 An independent technology company focused on building **software and digital products** that solve real problems and deliver meaningful value.
 
 My work spans:
 
-- 🤖 AI-powered applications
-- ⚙️ Automation & intelligent systems
-- 🛠️ Developer tools
-- 💻 Standalone software
-- 🧪 Experimental technologies
+- AI-powered applications
+- Automation and intelligent systems
+- Developer tools
+- Standalone software
+- Generative AI
+- Experimental technologies
 
 ---
 
