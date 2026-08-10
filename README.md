@@ -44,10 +44,6 @@ I like my systems modular, my models capable, and my AI a little too aware.
 
 My projects span AI-powered applications, developer tools, automation, and experimental technologies.
 
-## 📈 Top Languages:
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shaehnpkd&theme=dark&hide_border=false&layout=compact)
-
 ---
 
 ### ⚡ Beyond the Known.
